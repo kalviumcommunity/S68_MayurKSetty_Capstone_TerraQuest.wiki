@@ -118,7 +118,3 @@ git push origin <your-branch-name>
 Then, open a Pull Request on GitHub. Make sure all workflows pass.
 
 Once reviewed, your PR will be merged. 🎉
-
----
-
-### 🌏 TerraQuest — Made with ❤️ in India by Mayur K Setty. All rights reserved!
